@@ -36,7 +36,7 @@ Summary(ru.UTF-8):	Менеджер пакетов от RPM
 Summary(uk.UTF-8):	Менеджер пакетів від RPM
 Name:		rpm
 Version:	6.1.0
-Release:	4
+Release:	5
 Epoch:		1
 License:	GPL v2 / LGPL v2.1
 Group:		Base
@@ -150,7 +150,7 @@ Requires:	FHS >= 3.0-2
 Requires:	libgcrypt
 Requires:	popt >= %{popt_ver}
 Requires:	rpm-pld-macros >= 2.002
-%{?with_sequoia:%requires_eq_to rpm-sequoia rpm-sequoia-devel}
+%{?with_sequoia:Requires:	rpm-sequoia >= %{rpm_sequoia_ver}}
 %if %{with recommends_tags}
 Recommends:	rpm-plugin-audit
 Recommends:	rpm-plugin-prioreset
