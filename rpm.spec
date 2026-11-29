@@ -150,7 +150,6 @@ Requires:	FHS >= 3.0-2
 Requires:	libgcrypt
 Requires:	popt >= %{popt_ver}
 Requires:	rpm-pld-macros >= 2.002
-%{?with_sequoia:Requires:	rpm-sequoia >= %{rpm_sequoia_ver}}
 %if %{with recommends_tags}
 Recommends:	rpm-plugin-audit
 Recommends:	rpm-plugin-prioreset
